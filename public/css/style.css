@@ -299,3 +299,107 @@ select:focus{border-color:var(--primary)}
 }
 .badge-admin { background: #e0e7ff; color: #4338ca; }
 .badge-user { background: #dcfce7; color: #15803d; }
+
+
+
+<!-- FLOOR MAP -->
+<div class="tab-content active" id="tab-map">
+
+  <div class="legend">
+    <span class="legend-item">
+      <span class="dot dot-offline"></span> Offline Booked
+    </span>
+
+    <span class="legend-item">
+      <span class="dot dot-online"></span> Online Booked
+    </span>
+
+    <span class="legend-item">
+      <span class="dot dot-reserved"></span> Reserved
+    </span>
+
+    <span class="legend-item">
+      <span class="dot dot-avail"></span> Available
+    </span>
+  </div>
+
+  <div class="floor-map-container">
+
+    <div class="floor-label">FLOOR 1</div>
+
+    <div class="floor-grid">
+
+      <!-- SLOT 1 -->
+      <div class="slot-card offline"
+           onclick="openSlotPage('slot1.html')">
+
+        <h3>Slot 1</h3>
+
+        <div class="slot-icon">🅿️</div>
+
+        <p>OFFLINE</p>
+
+      </div>
+
+      <!-- SLOT 2 -->
+      <div class="slot-card offline"
+           onclick="openSlotPage('slot2.html')">
+
+        <h3>Slot 2</h3>
+
+        <div class="slot-icon">🅿️</div>
+
+        <p>OFFLINE</p>
+
+      </div>
+
+      <!-- SLOT 3 -->
+      <div class="slot-card offline"
+           onclick="openSlotPage('slot3.html')">
+
+        <h3>Slot 3</h3>
+
+        <div class="slot-icon">🅿️</div>
+
+        <p>OFFLINE</p>
+
+      </div>
+
+      <!-- SLOT 4 -->
+      <div class="slot-card offline"
+           onclick="openSlotPage('slot4.html')">
+
+        <h3>Slot 4</h3>
+
+        <div class="slot-icon">🅿️</div>
+
+        <p>OFFLINE</p>
+
+      </div>
+
+      <!-- SLOT 5 -->
+      <div class="slot-card offline"
+           onclick="openSlotPage('slot5.html')">
+
+        <h3>Slot 5</h3>
+
+        <div class="slot-icon">🅿️</div>
+
+        <p>OFFLINE</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+
+function openSlotPage(page) {
+    window.location.href = page;
+}
+
+</script>

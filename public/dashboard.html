@@ -7,6 +7,62 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="css/style.css"/>
 </head>
+<style>
+
+<style>
+
+.floor-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.slot-box{
+    background:#2d2350;
+    border:2px solid #9b7bff;
+    border-radius:18px;
+    padding:25px;
+    text-align:center;
+}
+
+.slot-box h3{
+    color:#c8b4ff;
+    margin-bottom:15px;
+}
+
+.slot-status{
+    color:#b388ff;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.offline-btn{
+    background:#9b7bff;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.offline-btn:hover{
+    background:#7c5cff;
+}
+
+</style>
+
+<!-- ADD THIS SCRIPT BEFORE </body> -->
+
+<script>
+
+function openSlotPage(page){
+    window.location.href = page;
+}
+
+</script>
+
 <body class="dash-body">
 
 <!-- SIDEBAR -->
@@ -48,7 +104,12 @@
     <a href="#" class="sb-link" data-tab="mybookings">📋 My Bookings</a>
     <a href="#" class="sb-link" data-tab="monitoring">📊 Live Monitoring</a>
     <a href="#" class="sb-link" data-tab="profile">👤 Profile</a>
-    <a href="http://192.168.1.4/" target="_blank" class="sb-link" style="color: #ff4757; font-weight: bold;">🔴 System Monitor</a>
+<!-- WORKING BUTTON VERSION -->
+
+<button onclick="window.open('http://192.168.4.1/','_blank')"
+        class="offline-btn">
+        🔴 OPEN SYSTEM MONITOR
+</button>
   </nav>
 
   <button class="sidebar-logout" id="logoutBtn">🚪 Logout</button>
@@ -78,6 +139,165 @@
         <div class="loading-slots">Loading slots...</div>
       </div>
     </div>
+
+    <!-- REPLACE THIS -->
+<div class="floor-grid" id="floorGrid">
+  <div class="loading-slots">Loading slots...</div>
+</div>
+
+<!-- WITH THIS -->
+
+<div class="floor-grid" id="floorGrid">
+
+  <!-- SLOT 1 -->
+<div class="slot-box">
+
+  <h3>Slot 1</h3>
+
+  <div class="slot-status">
+    IOT hardware data showing
+  </div>
+
+  <button class="offline-btn"
+          onclick="openSlotPage()">
+
+          OPEN
+
+  </button>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+
+function openSlotPage(){
+
+    window.open("http://192.168.4.1/" , "_blank");
+
+}
+
+</script>
+
+  <!-- SLOT 2 -->
+  
+<div class="slot-box">
+
+  <h3>Slot 2</h3>
+
+  <div class="slot-status">
+    IOT hardware data showing
+  </div>
+
+  <button class="offline-btn"
+          onclick="openSlotPage()">
+
+          OPEN
+
+  </button>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+
+function openSlotPage(){
+  window.open("http://192.168.4.1/" , "_blank");
+
+}
+
+</script>
+  <!-- SLOT 3 -->
+   
+<div class="slot-box">
+
+  <h3>Slot 3</h3>
+
+  <div class="slot-status">
+    IOT hardware data showing
+  </div>
+
+  <button class="offline-btn"
+          onclick="openSlotPage()">
+
+          OPEN
+
+  </button>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+
+function openSlotPage(){
+
+    window.open("http://192.168.4.1/" , "_blank");
+
+}
+
+</script>
+
+
+  <!-- SLOT 4 -->
+ 
+<div class="slot-box">
+
+  <h3>Slot 4</h3>
+
+  <div class="slot-status">
+    IOT hardware data showing
+  </div>
+
+  <button class="offline-btn"
+          onclick="openSlotPage()">
+
+          OPEN
+
+  </button>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+
+function openSlotPage(){
+
+    window.open("http://192.168.4.1/" , "_blank");
+
+}
+
+</script>
+
+  <!-- SLOT 5 -->
+   
+<div class="slot-box">
+
+  <h3>Slot 5</h3>
+
+  <div class="slot-status">
+    IOT hardware data showing
+  </div>
+
+  <button class="offline-btn"
+          onclick="openSlotPage()">
+
+          OPEN
+
+  </button>
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+
+function openSlotPage(){
+
+    window.open("http://192.168.4.1/" , "_blank");
+
+}
+
+</script>
+
+</div>
   </div>
 
   <!-- TAB: BOOK SLOT -->
